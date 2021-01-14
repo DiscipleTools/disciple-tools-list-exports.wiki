@@ -42,7 +42,12 @@ This is a simple csv export which is designed for copy and pasting this list int
 ![csv](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/csv.png)
 
 
-## Example of the Map
+## Example of the Map (Mapbox Key Required)
+
+This map visualization of your contact list is extremely powerful for understanding where your custom list is geographically. The totals at the top of the map indicate how many contacts have been mapped and how many do not have any known geolocated address. The Mapbox key is required to enable the points map. 
+
+If the number of contacts is over 100, then the points on the map must be hovered over in order to see the details of the contact. If the list is less than 100, then the contact details box is enabled for all the contacts. If you click the map, you can close all the boxes. If you hover or click the contact point you can open the details box.
+
 
 ![map](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/map.png)
 
