@@ -21,9 +21,24 @@ The purpose of the BCC email tool is to create a list of contact you want to com
 
 ![bcc](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/bcc.png)
 
+In the example above, when you click the button "Open Group 1", this will load the addresses into your default email client (either your online email or local software. Whatever your computer is set to open when clicking an email link.)
+
+If you click the link to show addresses, you can copy these and take them into your client manually.
+
+
+## Example of the Phone List
+
+
 ![phone](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/phone.png)
 
+
+
+## Example of the CSV export
+
 ![csv](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/csv.png)
+
+
+## Example of the Map
 
 ![map](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/map.png)
 
