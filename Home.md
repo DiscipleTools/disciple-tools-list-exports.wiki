@@ -14,6 +14,11 @@ This tile is added to the left side of the Contacts list menu. Once you have cre
 ![tile](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/list-exports.png)
 
 
+## Example of the BCC email list page
+
+The purpose of the BCC email tool is to create a list of contact you want to communicate with and to create a BCC email that hide the email addresses from the recipients. This allows you to use your default email client to distribute a bulk communication and it will come from your email address and replies will come to your email address. Because BCC is not recommended beyond 50 addresses, the export groups the addresses into groups of 50. It also lists what contacts do not have addresses and are not included in the export.
+
+
 ![bcc](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/bcc.png)
 
 ![phone](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/phone.png)
