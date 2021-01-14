@@ -28,8 +28,11 @@ If you click the link to show addresses, you can copy these and take them into y
 
 ## Example of the Phone List
 
+You can highlight and copy the list of phone numbers and paste them into WhatsApp, Messages, Signal, or your texting app. This allows for a fast way to build a group conversation. At the bottom of the list (or if you click the link "Full List" to collapse it), the number of contacts without a phone number is listed.
 
 ![phone](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/phone.png)
+
+![phone](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-list-exports/master/documentation/phone-collapsed.png)
 
 
 
