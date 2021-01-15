@@ -6,6 +6,7 @@ Bulk export your contact list to blind batch emails (BCC), CSV, a phone list, or
 
 This plugin adds a tile which allows you to export the contact list to blind carbon copy (BCC) email list, a phone list, a CSV, or a high quality map. 
 
+change 
 ---
 ## Example of the Tile
 
